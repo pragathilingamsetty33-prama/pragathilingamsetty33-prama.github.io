@@ -9,16 +9,16 @@
   }
 
   body {
-    @apply bg-slate-950 text-slate-100 antialiased overflow-x-hidden;
+    @apply bg-stone-50 text-stone-900 antialiased overflow-x-hidden;
     background-image: 
-      radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.08) 0px, transparent 50%),
-      radial-gradient(at 100% 100%, rgba(139, 92, 246, 0.08) 0px, transparent 50%);
+      radial-gradient(at 0% 0%, rgba(198, 93, 59, 0.10) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(214, 164, 116, 0.12) 0px, transparent 50%);
     background-attachment: fixed;
   }
 
   /* Accessible focus states */
   *:focus-visible {
-    @apply outline-none ring-2 ring-indigo-400 ring-offset-2 ring-offset-slate-950;
+    @apply outline-none ring-2 ring-orange-500 ring-offset-2 ring-offset-stone-50;
   }
 }
 
@@ -28,25 +28,25 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #020617;
+  background: #faf7f2;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1e293b;
+  background: #d6d3d1;
   border-radius: 5px;
-  border: 2px solid #020617;
+  border: 2px solid #faf7f2;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #334155;
+  background: #a8a29e;
 }
 
 /* Glassmorphic utilities */
 .glass-panel {
-  background: rgba(15, 23, 42, 0.75);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(255, 253, 249, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(120, 113, 108, 0.14);
 }
 
 .glass-panel-hover {
@@ -54,25 +54,134 @@
 }
 
 .glass-panel-hover:hover {
-  border-color: rgba(99, 102, 241, 0.4);
+  border-color: rgba(198, 93, 59, 0.38);
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.15);
+  box-shadow: 0 14px 34px -14px rgba(120, 53, 15, 0.18);
 }
 
 .glow-gradient {
-  background: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #06b6d4 100%);
+  background: linear-gradient(135deg, #c65d3b 0%, #d4a474 50%, #b45309 100%);
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, #ffffff 20%, #cbd5e1 60%, #818cf8 100%);
+  background: linear-gradient(135deg, #292524 20%, #57534e 60%, #c65d3b 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-primary {
-  background: linear-gradient(135deg, #818cf8 0%, #c084fc 100%);
+  background: linear-gradient(135deg, #a53e24 0%, #d47a52 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+/* Warm editorial theme overrides for the existing Tailwind utility palette. */
+.bg-slate-950\/50,
+.bg-slate-950\/40,
+.bg-slate-950,
+.bg-slate-950\/85,
+.bg-slate-950\/90,
+.bg-slate-950\/60 {
+  background-color: #faf7f2 !important;
+}
+
+.bg-slate-900,
+.bg-slate-900\/60,
+.bg-slate-900\/80,
+.bg-slate-900\/90 {
+  background-color: #f2ede5 !important;
+}
+
+.bg-slate-800,
+.bg-slate-800\/60,
+.bg-slate-800\/80 {
+  background-color: #e7dfd3 !important;
+}
+
+.border-slate-800,
+.border-slate-800\/80,
+.border-slate-700,
+.border-slate-700\/80,
+.border-slate-700\/60,
+.border-slate-600 {
+  border-color: #ddd4c7 !important;
+}
+
+.text-slate-100,
+.text-slate-200,
+.text-slate-300 {
+  color: #292524 !important;
+}
+
+.text-white {
+  color: #292524 !important;
+}
+
+.text-slate-400,
+.text-slate-500 {
+  color: #78716c !important;
+}
+
+.text-indigo-200,
+.text-indigo-300,
+.text-indigo-400,
+.text-purple-400,
+.text-cyan-400,
+.text-blue-400 {
+  color: #b84f31 !important;
+}
+
+.bg-indigo-600,
+.bg-indigo-600\/90,
+.bg-indigo-600\/25,
+.bg-indigo-500\/20 {
+  background-color: #c65d3b !important;
+}
+
+.bg-indigo-500\/30,
+.bg-indigo-950,
+.bg-indigo-950\/20,
+.bg-indigo-950\/60,
+.bg-indigo-950\/80 {
+  background-color: #f3dfd4 !important;
+}
+
+.border-indigo-500,
+.border-indigo-500\/30,
+.border-indigo-500\/40,
+.border-indigo-500\/20 {
+  border-color: #d89a80 !important;
+}
+
+[class*="bg-indigo-600"].text-white,
+[class*="bg-indigo-500"].text-white,
+a[class*="bg-indigo-600"] {
+  color: #fffaf4 !important;
+}
+
+[class*="hover:bg-indigo"]:hover {
+  background-color: #ad4b2d !important;
+  border-color: #ad4b2d !important;
+}
+
+[class*="hover:border-indigo"]:hover {
+  border-color: #d89a80 !important;
+}
+
+[class*="hover:text-indigo"]:hover {
+  color: #a53e24 !important;
+}
+
+[class*="ring-indigo"] {
+  --tw-ring-color: #d47a52 !important;
+}
+
+.shadow-indigo-600\/30,
+.shadow-indigo-500\/20,
+.shadow-indigo-500\/30,
+.shadow-indigo-500\/40,
+.shadow-indigo-500\/50 {
+  --tw-shadow-color: rgba(120, 53, 15, 0.18) !important;
 }
 
 /* Animation accessibility reduction */

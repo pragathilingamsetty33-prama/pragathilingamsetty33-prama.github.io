@@ -8,6 +8,19 @@ export default {
   theme: {
     extend: {
       colors: {
+        terracotta: {
+          50: '#fff7f2',
+          100: '#fdebe2',
+          200: '#f8cbb7',
+          300: '#eaa68a',
+          400: '#dc7d5d',
+          500: '#c65d3b',
+          600: '#ad4b2d',
+          700: '#8f3d25',
+          800: '#743422',
+          900: '#602d20',
+          950: '#34150d',
+        },
         primary: {
           50: '#eef2ff',
           100: '#e0e7ff',

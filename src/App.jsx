@@ -27,7 +27,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100 selection:bg-indigo-500/30 selection:text-indigo-200 relative">
+    <div data-theme="warm-terracotta" className="min-h-screen flex flex-col bg-stone-50 text-stone-900 selection:bg-orange-200 selection:text-orange-900 relative">
       {/* Top Navbar */}
       <Navbar />
 
@@ -49,7 +49,7 @@ export default function App() {
       {showScrollTop && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-6 right-6 z-40 p-3 rounded-xl bg-indigo-600/90 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-600/30 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+          className="fixed bottom-6 right-6 z-40 p-3 rounded-xl bg-orange-700 hover:bg-orange-600 text-white shadow-lg shadow-orange-900/20 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-orange-500"
           aria-label="Scroll to top of page"
         >
           <ArrowUp className="w-5 h-5" />
